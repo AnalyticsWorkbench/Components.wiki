@@ -1,6 +1,6 @@
 # SGF example
 
-`
+``` json
 {
   "metadata":{
     "title":"cscl_unipartite.gml",
@@ -32,4 +32,4 @@
     ]
   }
 }
-`
+```
