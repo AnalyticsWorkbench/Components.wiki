@@ -1,6 +1,4 @@
-# Data formats
-
-## Sisob Graph Format (SGF)
+# Sisob Graph Format (SGF)
 Network representations ([[SGF example]]).
 
 ```NETWORK := { metadata , data }
@@ -26,7 +24,7 @@ Network representations ([[SGF example]]).
                 target := STRING // Must refer to a node id.
         ... := STRING // Node and edge properties. Ignored by most components if not specified as node or edge properties in the metadata (see above).```
             
-## Sisob Data Table Format (STF)
+# Sisob Data Table Format (STF)
 Representation of tabular data ([[STF example]])
 ```TABLE := { metadata , data }
     metadata := { directed, datalinks, name, description+, properties }
