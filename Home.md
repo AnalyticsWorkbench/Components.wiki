@@ -1,4 +1,4 @@
-Welcome to the Components wiki!
+### Contents
 
 [[Setup]]
 
