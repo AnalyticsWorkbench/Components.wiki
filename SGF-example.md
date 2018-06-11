@@ -1,5 +1,3 @@
-# SGF example
-
 ``` json
 {
   "metadata":{
