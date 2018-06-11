@@ -41,7 +41,8 @@ Representation of tabular data ([[STF example]])
         row := { id, label, ... }
             id := STRING
             label := STRING
-            ... := STRING // Node and edge properties. Ignored by most components if not specified as node or edge properties in the metadata (see above).```
+            ... := STRING // Node and edge properties. Ignored by most components if not specified as node or edge properties in the metadata (see above).
+```
 
 
 ## Activity Streams Format (.AS)
