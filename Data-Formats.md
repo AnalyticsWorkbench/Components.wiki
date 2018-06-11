@@ -22,7 +22,8 @@ Network representations ([[SGF example]]).
             edgeObj := { id, source, target, ... }
                 source := STRING // Must refer to a node id.
                 target := STRING // Must refer to a node id.
-        ... := STRING // Node and edge properties. Ignored by most components if not specified as node or edge properties in the metadata (see above).```
+        ... := STRING // Node and edge properties. Ignored by most components if not specified as node or edge properties in the metadata (see above).
+```
             
 # Sisob Data Table Format (STF)
 Representation of tabular data ([[STF example]])
