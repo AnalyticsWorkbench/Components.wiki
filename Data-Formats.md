@@ -28,8 +28,7 @@ Network representations ([[SGF example]]).
             
 ## Sisob Data Table Format (STF)
 Representation of tabular data ([[STF example]])
-`
-TABLE := { metadata , data }
+`TABLE := { metadata , data }
     metadata := { directed, datalinks, name, description+, properties }
         datalinks := [filenames] // Order of data files. Only relevant if there are multiple files to process.
         name := STRING // Name of the graph.
@@ -43,8 +42,7 @@ TABLE := { metadata , data }
         row := { id, label, ... }
             id := STRING
             label := STRING
-            ... := STRING // Node and edge properties. Ignored by most components if not specified as node or edge properties in the metadata (see above).        
-`    
+            ... := STRING // Node and edge properties. Ignored by most components if not specified as node or edge properties in the metadata (see above).`    
 
 
 ## Activity Streams Format (.AS)
