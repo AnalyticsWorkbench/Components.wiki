@@ -1,0 +1,7 @@
+## Too many clients: 
+Postgrade capacity, 
+1. find the postgrade config file 
+1. edit the line max_connections from 100 to 1000, then restart your post 
+
+
+![screenshot 2018-07-17 15 02](https://user-images.githubusercontent.com/17232450/42819517-1be8ec08-89d4-11e8-8e57-22844e9bde1b.png)
