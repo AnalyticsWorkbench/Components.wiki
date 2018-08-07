@@ -3,3 +3,10 @@ create data base grant access : [[LINK CREATE ACCESS](https://www.postgresql.org
 
 to delete data base : 
 `dropdb workbench `
+
+
+brew install postgres
+brew uninstall postgres
+
+
+pgAdmin 4 
