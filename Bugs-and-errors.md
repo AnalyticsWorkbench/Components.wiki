@@ -1,6 +1,6 @@
 ## Too many clients: 
-Postgrade capacity, 
-1. find the postgrade config file 
+PostgresSQL capacity, 
+1. find the PostgresSQL config file 
 1. edit the line max_connections from 100 to 1000, then restart your post 
 
 
