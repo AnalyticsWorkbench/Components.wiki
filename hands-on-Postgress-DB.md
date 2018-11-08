@@ -1,4 +1,4 @@
-**Initial commands for PSQL. **
+# **** Initial commands for PSQL. ****
 
 \dt show user table 
 \l check the database 
