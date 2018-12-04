@@ -6,4 +6,4 @@ If you are interested to know more about activity-Stream meta data please take l
 
 If you want to know about the Centrality meta-Data please take look at 👍 
 
-   `[Structured Graph Format (SGF)](https://searchmicroservices.techtarget.com/definition/Structured-Graph-Format-SGF)`
+   [Structured Graph Format (SGF)](https://searchmicroservices.techtarget.com/definition/Structured-Graph-Format-SGF)
